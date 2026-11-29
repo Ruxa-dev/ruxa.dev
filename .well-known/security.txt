@@ -1,0 +1,4 @@
+Contact: mailto:security@ruxa.dev
+Expires: 2027-11-29T00:00:00Z
+Preferred-Languages: en
+Canonical: https://ruxa.dev/.well-known/security.txt
