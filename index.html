@@ -3,40 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#F4F5F8">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F9FC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1020" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/assets/favicon.png" type="image/png" sizes="180x180">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600;700&amp;display=swap">
 <link rel="stylesheet" href="/assets/brand.css">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/consent.js" defer></script>
-<title>Ruxa — Coming soon</title>
-<meta name="description" content="Ruxa helps IT teams stop surprise software purchases. A browser extension asks for IT approval before anyone on the team buys a new tool, and an approval trail shows where software spend is going. Built for IT and finance teams who want control without slowing people down. Launching soon.">
+<title>Ruxa — Small tools that show what changed before it costs you</title>
+<meta name="description" content="Ruxa is building two separate products: Ruxa Contracts, for API contract changes in your terminal and GitHub workflow, and Ruxa Checkouts, for asking IT before new work software is bought. Neither is available yet.">
 <link rel="canonical" href="https://ruxa.dev/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ruxa">
-<meta property="og:title" content="Ruxa — Coming soon">
-<meta property="og:description" content="Ruxa helps IT teams stop surprise software purchases. A browser extension asks for IT approval before anyone on the team buys a new tool, and an approval trail shows where software spend is going. Built for IT and finance teams who want control without slowing people down. Launching soon.">
+<meta property="og:title" content="Ruxa — Small tools that show what changed before it costs you">
+<meta property="og:description" content="Ruxa is building two separate products: Ruxa Contracts, for API contract changes in your terminal and GitHub workflow, and Ruxa Checkouts, for asking IT before new work software is bought. Neither is available yet.">
 <meta property="og:url" content="https://ruxa.dev/">
 <meta property="og:image" content="https://ruxa.dev/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ruxa: Small tools that show what changed before it costs you">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ruxa — Coming soon">
-<meta name="twitter:description" content="Ruxa helps IT teams stop surprise software purchases. A browser extension asks for IT approval before anyone on the team buys a new tool, and an approval trail shows where software spend is going. Built for IT and finance teams who want control without slowing people down. Launching soon.">
+<meta name="twitter:title" content="Ruxa — Small tools that show what changed before it costs you">
+<meta name="twitter:description" content="Ruxa is building two separate products: Ruxa Contracts, for API contract changes in your terminal and GitHub workflow, and Ruxa Checkouts, for asking IT before new work software is bought. Neither is available yet.">
 <meta name="twitter:image" content="https://ruxa.dev/assets/og-image.png">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <main id="main" class="stage">
   <div class="stage-inner">
-    <img class="logo" src="/assets/logo.svg" alt="Ruxa logo">
-    <h1 class="sr-only">Ruxa</h1>
-    <p class="tagline">Software spend, approved before it is bought.</p>
-    <p class="description">Ruxa helps IT teams stop surprise software purchases. A browser extension asks for IT approval before anyone on the team buys a new tool, and an approval trail shows where software spend is going. Built for IT and finance teams who want control without slowing people down. Launching soon.</p>
-    <p class="badge">Coming soon</p>
-    <p class="contact">Contact us: <a href="mailto:hello@ruxa.dev">hello@ruxa.dev</a></p>
+    <picture><source srcset="/assets/logo-reverse.svg" media="(prefers-color-scheme: dark)"><img class="logo" src="/assets/logo.svg" alt="Ruxa" width="159" height="56"></picture>
+    <h1>Small tools that show what changed before it costs you</h1>
+    <p class="intro">Ruxa is working on two separate products. Neither is available yet.</p>
+    <div class="cards">
+      <section class="card card--contracts" aria-labelledby="contracts">
+        <div class="card-head">
+          <picture><source srcset="/assets/ruxa-contracts-mark-reverse.svg" media="(prefers-color-scheme: dark)"><img class="mark" src="/assets/ruxa-contracts-mark.svg" alt="" width="28" height="28"></picture>
+          <h2 id="contracts">Ruxa Contracts</h2>
+          <span class="tag">In development</span>
+        </div>
+        <p>See when a third-party API changes its contract — in your terminal and GitHub workflow.</p>
+        <p class="audience">For backend and platform engineers.</p>
+      </section>
+      <section class="card card--checkouts" aria-labelledby="checkouts">
+        <div class="card-head">
+          <picture><source srcset="/assets/ruxa-checkouts-mark-reverse.svg" media="(prefers-color-scheme: dark)"><img class="mark" src="/assets/ruxa-checkouts-mark.svg" alt="" width="28" height="28"></picture>
+          <h2 id="checkouts">Ruxa Checkouts</h2>
+          <span class="tag">In research</span>
+        </div>
+        <p>Ask IT before new work software is bought, in company-managed Chrome.</p>
+        <p class="audience">For IT and finance teams.</p>
+      </section>
+    </div>
+    <p class="contact">Contact: <a href="mailto:hello@ruxa.dev">hello@ruxa.dev</a></p>
   </div>
 </main>
 <footer class="site-footer">
