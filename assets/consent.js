@@ -64,16 +64,36 @@
       loadClarity();
     } else {
       gtag('consent', 'update', { analytics_storage: 'denied' });
-      if (clarityLoaded && typeof window.clarity === 'function') window.clarity('consent', false);
+      if (!gtmLoaded && !clarityLoaded) return;
+      if (typeof window.clarity === 'function') window.clarity('consent', false);
+      // The tools are already in this page: remove their cookies and start again without them.
+      document.cookie.split('; ').forEach(function (c) {
+        var name = c.split('=')[0];
+        if (!/^(_ga|_gid|_cl)/.test(name)) return;
+        ['', '; domain=' + location.hostname].forEach(function (domain) {
+          document.cookie = name + '=; path=/; max-age=0' + domain;
+        });
+      });
+      location.reload();
     }
   }
 
   if (stored === 'granted') { loadGtm(); loadClarity(); }
 
   var banner = null;
+  var opener = null;
+  // Keeps the end of the page, and whatever has keyboard focus, clear of the banner.
+  function makeRoom() {
+    var room = banner ? banner.offsetHeight + 32 + 'px' : '';
+    document.body.style.paddingBottom = room;
+    document.documentElement.style.scrollPaddingBottom = room;
+  }
   function close() {
     if (banner && banner.parentNode) banner.parentNode.removeChild(banner);
     banner = null;
+    makeRoom();
+    if (opener) opener.focus();
+    opener = null;
   }
   function choose(choice) {
     saveChoice(choice);
@@ -112,6 +132,7 @@
     banner.appendChild(p);
     banner.appendChild(actions);
     document.body.appendChild(banner);
+    makeRoom();
     if (focus) accept.focus();
   }
 
@@ -123,8 +144,15 @@
       var el = t && t.closest ? t.closest('[data-consent-open]') : null;
       if (!el) return;
       e.preventDefault();
+      if (banner) { banner.querySelector('button').focus(); return; }
+      opener = el;
       show(true);
     });
+    document.addEventListener('keydown', function (e) {
+      // Only a banner opened from the footer: the first question needs an answer.
+      if (e.key === 'Escape' && opener) close();
+    });
+    window.addEventListener('resize', makeRoom);
   }
   if (document.body) init();
   else document.addEventListener('DOMContentLoaded', init);
