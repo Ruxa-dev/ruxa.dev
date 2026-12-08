@@ -34,7 +34,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--focus-ring); ou
 
 .cards { display: grid; gap: 1rem; text-align: left; }
 .card { padding: 1.375rem; background: var(--bg-surface); border: 1px solid var(--line-subtle); border-radius: 8px; }
-.card--checkouts { border: 1px dashed var(--line-strong); }
 .card-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
 .card h2 { margin: 0; font-size: 1.125rem; line-height: 1.45; font-weight: 700; }
 .card p { margin: 0.5rem 0 0; }
@@ -46,7 +45,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--focus-ring); ou
   background: var(--baseline-tint); color: var(--baseline-fg);
   font-size: 0.8125rem; line-height: 1rem; font-weight: 600;
 }
-.card--checkouts .tag { border: 1px dashed var(--unsupported-line); background: var(--unsupported-tint); color: var(--unsupported-fg); }
 
 .site-footer {
   padding: 1.25rem 1.5rem 1.75rem;
