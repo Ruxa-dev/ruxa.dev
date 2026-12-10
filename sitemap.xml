@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ruxa.dev/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://ruxa.dev/privacy/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ruxa.dev/</loc></url>
+  <url><loc>https://ruxa.dev/about/</loc></url>
+  <url><loc>https://ruxa.dev/accessibility/</loc></url>
+  <url><loc>https://ruxa.dev/checkouts/</loc></url>
+  <url><loc>https://ruxa.dev/contact/</loc></url>
+  <url><loc>https://ruxa.dev/cookies/</loc></url>
+  <url><loc>https://ruxa.dev/docs/</loc></url>
+  <url><loc>https://ruxa.dev/docs/checkouts/</loc></url>
+  <url><loc>https://ruxa.dev/docs/github/</loc></url>
+  <url><loc>https://ruxa.dev/docs/quickstart/</loc></url>
+  <url><loc>https://ruxa.dev/docs/reading-a-report/</loc></url>
+  <url><loc>https://ruxa.dev/docs/recovery/</loc></url>
+  <url><loc>https://ruxa.dev/docs/results/</loc></url>
+  <url><loc>https://ruxa.dev/faq/</loc></url>
+  <url><loc>https://ruxa.dev/privacy/</loc></url>
+  <url><loc>https://ruxa.dev/terms/</loc></url>
 </urlset>
