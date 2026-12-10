@@ -1,0 +1,22 @@
+# Ruxa
+
+> Ruxa Contracts is a command-line tool and GitHub Action that shows when a third-party API you use changes its published OpenAPI contract.
+
+## Pages
+
+- [Ruxa: see when a third-party API changes its contract](https://ruxa.dev/): Ruxa Contracts is a command-line tool and GitHub Action that shows when a third-party API you use changes its published OpenAPI contract.
+- [About · Ruxa](https://ruxa.dev/about/): Ruxa makes two separate products: Ruxa Contracts for engineers, and Ruxa Checkouts, still in development, for IT and finance teams.
+- [Accessibility · Ruxa](https://ruxa.dev/accessibility/): What this website does to be usable by everyone, how it has been checked by automated tests, what has not been tested, and how to report a barrier.
+- [Ruxa Checkouts: ask IT before new work software is bought](https://ruxa.dev/checkouts/): Ruxa Checkouts is designed to pause checkouts in company-managed browsers and send the request to IT. It is in development and not available yet.
+- [Contact · Ruxa](https://ruxa.dev/contact/): How to reach Ruxa by email, and where privacy requests, accessibility reports and security reports go.
+- [Cookies and browser storage · Ruxa](https://ruxa.dev/cookies/): What this website keeps in your browser, when, and how to change it: one stored answer, and measurement tools that load only if you agree.
+- [Docs · Ruxa](https://ruxa.dev/docs/): Guides for Ruxa Contracts: first check, reading a report, results and coverage, recovery and GitHub setup. Also how Ruxa Checkouts is designed to work.
+- [Docs · Ruxa Checkouts](https://ruxa.dev/docs/checkouts/): How Ruxa Checkouts is designed to work: setup for IT, what it covers, what it records and for how long, and answers for employees.
+- [GitHub setup · Ruxa Contracts](https://ruxa.dev/docs/github/): Run Ruxa Contracts in GitHub Actions: check pull requests, choose report-only or failing mode, add a comment, and run on a schedule.
+- [Quickstart · Ruxa Contracts](https://ruxa.dev/docs/quickstart/): Install Ruxa Contracts, see which providers it finds, save a baseline, run your first check and add it to GitHub.
+- [Reading a report · Ruxa Contracts](https://ruxa.dev/docs/reading-a-report/): An example Ruxa Contracts report explained: the result, the change and its evidence, how much was compared, and what to do next.
+- [When something goes wrong · Ruxa Contracts](https://ruxa.dev/docs/recovery/): Common problems Ruxa Contracts reports, what they mean and how to fix them: specs that can’t be fetched, missing or invalid baselines, config errors and more.
+- [Results and coverage · Ruxa Contracts](https://ruxa.dev/docs/results/): What Ruxa Contracts results, provider tags and exit codes mean, what coverage counts, and what Ruxa can’t tell you.
+- [Questions and answers · Ruxa](https://ruxa.dev/faq/): Short answers about Ruxa Contracts and Ruxa Checkouts: what they do, what they don’t, what they collect, and what this website measures.
+- [Privacy notice · Ruxa](https://ruxa.dev/privacy/): What this website collects, what loads for measurement if you agree, what Ruxa Contracts sends, and how to ask for a copy or deletion.
+- [Terms of use · Ruxa](https://ruxa.dev/terms/): The terms for using this website: what it is, what we ask of you, and what we do not promise.
