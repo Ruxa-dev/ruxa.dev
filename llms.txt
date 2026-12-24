@@ -1,14 +1,15 @@
 # Ruxa
 
-> Ruxa Contracts is a command-line tool and GitHub Action that shows when a third-party API you use changes its published OpenAPI contract.
+> Ruxa is building two separate tools. Ruxa Checkouts is designed to pause checkouts in company-managed browsers and ask IT first. Ruxa Contracts, not yet released, is designed to show when a third-party API changes its published contract.
 
 ## Pages
 
-- [Ruxa: see when a third-party API changes its contract](https://ruxa.dev/): Ruxa Contracts is a command-line tool and GitHub Action that shows when a third-party API you use changes its published OpenAPI contract.
+- [Ruxa: Checkouts for IT teams, Contracts for engineers](https://ruxa.dev/): Ruxa is building two separate tools. Ruxa Checkouts is designed to pause checkouts in company-managed browsers and ask IT first. Ruxa Contracts, not yet released, is designed to show when a third-party API changes its published contract.
 - [About · Ruxa](https://ruxa.dev/about/): Ruxa makes two separate products: Ruxa Contracts for engineers, and Ruxa Checkouts, still in development, for IT and finance teams.
 - [Accessibility · Ruxa](https://ruxa.dev/accessibility/): What this website does to be usable by everyone, how it has been checked by automated tests, what has not been tested, and how to report a barrier.
 - [Ruxa Checkouts: ask IT before new work software is bought](https://ruxa.dev/checkouts/): Ruxa Checkouts is designed to pause checkouts in company-managed browsers and send the request to IT. It is in development and not available yet.
 - [Contact · Ruxa](https://ruxa.dev/contact/): How to reach Ruxa by email, and where privacy requests, accessibility reports and security reports go.
+- [Ruxa Contracts: see when a third-party API changes its contract](https://ruxa.dev/contracts/): Ruxa Contracts is a command-line tool and GitHub Action that shows when a third-party API you use changes its published OpenAPI contract.
 - [Cookies and browser storage · Ruxa](https://ruxa.dev/cookies/): What this website keeps in your browser, when, and how to change it: one stored answer, and measurement tools that load only if you agree.
 - [Docs · Ruxa](https://ruxa.dev/docs/): Guides for Ruxa Contracts: first check, reading a report, results and coverage, recovery and GitHub setup. Also how Ruxa Checkouts is designed to work.
 - [Docs · Ruxa Checkouts](https://ruxa.dev/docs/checkouts/): How Ruxa Checkouts is designed to work: setup for IT, what it covers, what it records and for how long, and answers for employees.
